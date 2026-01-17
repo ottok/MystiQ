@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2016-2017 Jean-Baptiste Kempf CC-0 -->
-<component type="desktop">
-  <id>mystiq.desktop</id>
+<component type="desktop-application">
+  <id>org.gnome.mystiq</id>
   <launchable type="desktop-id">mystiq.desktop</launchable>
   <metadata_license>CC0-1.0</metadata_license>
   <name>MystiQ Video Converter</name>
-  <summary>Multimedia Video Converter</summary>
+  <summary>MystiQ Video Converter, an open-source multimedia converter</summary>
   <name xml:lang="zh_TW">MystiQ Video Converter</name>
   <name xml:lang="zh_CN">MystiQ Video Converter</name>
   <name xml:lang="wa">MystiQ Video Converter</name>
@@ -84,7 +84,6 @@
   <name xml:lang="ar">MystiQ Video Converter</name>
   <name xml:lang="an">MystiQ Video Converter</name>
   <name xml:lang="af">MystiQ Video Converter</name>
-  <summary>MystiQ Video Converter, an open-source multimedia converter</summary>
   <description>
       <p>
           MystiQ is a GUI for FFmpeg, a powerful media converter. FFmpeg can read audio and video files in various formats and convert them into other formats. MystiQ features an intuitive graphical interface and a rich set of presets to help you convert media files within a few clicks. Advanced users can also adjust conversion parameters in detail.
@@ -99,13 +98,29 @@
       <category>Qt</category>
   </categories>
   <releases>
-    <release version="20.03.18"/>
+    <release version="20.03.18" date="2020-03-18"/>
   </releases>
   <project_group>SWL-X</project_group>
   <project_license>GPL-3.0</project_license>
-  <developer_name>Maikel Llamaret Heredia</developer_name>
+  <developer id="webmisolutions.com">
+    <name>Maikel Llamaret Heredia</name>
+  </developer>
   <update_contact>Maikel Llamaret Heredia -- llamaret@webmisolutions.com</update_contact>
+  <content_rating type="oars-1.1" />
+  <icon type="stock">org.gnome.mystiq</icon>
   <screenshots>
-    <screenshot type="default">https://mystiqapp.com/mystiq.png</screenshot>
+    <screenshot type="default">
+      <caption>The main windows</caption>
+      <image>https://github.com/swl-x/MystiQ/blob/master/icons/screenshot1.png?raw=true</image>
+    </screenshot>
+    <screenshot>
+      <image>https://github.com/swl-x/MystiQ/blob/master/icons/screenshot2.png?raw=true</image>
+    </screenshot>
+    <screenshot>
+      <image>https://github.com/swl-x/MystiQ/blob/master/icons/screenshot3.png?raw=true</image>
+    </screenshot>
+    <screenshot>
+      <image>https://github.com/swl-x/MystiQ/blob/master/icons/screenshot4.png?raw=true</image>
+    </screenshot>
   </screenshots>
 </component>
